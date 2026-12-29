@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/termos", "destination": "https://app.construview.io/termos", "permanent": false },
+    { "source": "/privacidade", "destination": "https://app.construview.io/privacidade", "permanent": false }
+  ]
+}
